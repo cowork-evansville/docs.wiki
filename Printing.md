@@ -1,6 +1,6 @@
 This article outlines how to use the printer.
 
-TODO: add images
+TODO: Windows Instructions
 
 [Driver Download](https://www.konicaminolta.eu/en/business-solutions/products/office/discontinued-products/multifunctional-printers/colour/bizhub-c454/downloads.html)
 
