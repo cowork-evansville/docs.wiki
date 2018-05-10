@@ -1,4 +1,4 @@
-[https://github.com/cowork-evansville/docs/wiki](Home)
+[Home](https://github.com/cowork-evansville/docs/wiki)
 
 Top pages:
-* [https://github.com/cowork-evansville/docs/Printing](Printing)
+* [Printing](https://github.com/cowork-evansville/docs/Printing)
