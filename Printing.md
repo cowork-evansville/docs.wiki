@@ -2,7 +2,9 @@ This article outlines how to use the printer.
 
 TODO: Windows Instructions
 
-[Driver Download](https://www.konicaminolta.eu/en/business-solutions/products/office/discontinued-products/multifunctional-printers/colour/bizhub-c454/downloads.html)
+[Driver Download](https://www.konicaminolta.eu/eu-en/support/download-centre) and search for `bizhub 554e`
+
+[Direct Download](https://o.cses.konicaminolta.com/file/Default.aspx?FilePath=DL/201606/27031742/BHC554ePSMacOS109_540MU.dmg}
 
 ## Mac Installation Instructions
 
